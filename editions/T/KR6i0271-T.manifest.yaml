@@ -1,0 +1,86 @@
+canonical_identifier: bkk:krp/KR6i0271/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0271/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說大乘智印經
+  identifiers:
+    krp: KR6i0271
+    cbeta: T15n0634
+    cbeta_old_id: T15n0634
+    authorityid: CA0004093
+    json_key: T0634
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T15/T15n0634.xml
+    old_id: T15n0634
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0271_000-T.yaml, hash: 'sha256:a022791e27bd6d9438d23d351e380c2243ce3f3a4d2a749d0db0df0260300e06'}
+  - {seq: 1, filename: KR6i0271_001-T.yaml, hash: 'sha256:3680be00e2d66657e71dbd807aa600eec31218a22b82d1147f48879cbc79d49f'}
+  - {seq: 2, filename: KR6i0271_002-T.yaml, hash: 'sha256:05fccbc504293b204464de677769e9a035ade59c4aaaa732b6ec23a6314358c7'}
+  - {seq: 3, filename: KR6i0271_003-T.yaml, hash: 'sha256:ef9b4df099f8d8c3b5797ffca212f5f64e394082c29036c7a86abbfb57b4f2bf'}
+  - {seq: 4, filename: KR6i0271_004-T.yaml, hash: 'sha256:eb990c902f78cf57f5a72f8f08e383afb2b27f938d52d7d020394df170728997'}
+  - {seq: 5, filename: KR6i0271_005-T.yaml, hash: 'sha256:117acf9568ad4676cdb26df37ba86d026d820a5f42f0dbdbfb3f06f4d3b73d6b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0271_000-T.markers.yaml, hash: 'sha256:e8b9299d078e8d5ad6ba4b213fb5a657efbe23b94c5c6219c277f598551df591'}
+  - {seq: 1, role: markers, filename: assets/KR6i0271_001-T.markers.yaml, hash: 'sha256:27864432bf1a2542da16544cd6164b9eec837b50944049497aa10b5125daf246'}
+  - {seq: 2, role: markers, filename: assets/KR6i0271_002-T.markers.yaml, hash: 'sha256:36d7e300895b34829e96ec27a02bb0efdfb8d4a38d6704a32704bd3a3e4ec308'}
+  - {seq: 3, role: markers, filename: assets/KR6i0271_003-T.markers.yaml, hash: 'sha256:6a85cc98123bb89b8d9db5e877f8030fd14016f5a7daee99782288d031c16568'}
+  - {seq: 4, role: markers, filename: assets/KR6i0271_004-T.markers.yaml, hash: 'sha256:002c75627d334733c8b73a7a20c95080d605db0703761a947d3a443e8f75f032'}
+  - {seq: 5, role: markers, filename: assets/KR6i0271_005-T.markers.yaml, hash: 'sha256:a7e34d04fb7a343dd654dac20aa3320e6fe121a41dbcd99c83b5745c421d21ad'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0271_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3083
+  label: 佛說大乘智印經卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0271_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 3109
+  label: 佛說大乘智印經卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0271_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 2981
+  label: 佛說大乘智印經卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0271_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 4160
+  label: 佛說大乘智印經卷第四第五同卷
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0271_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 3520
+  label: 佛說大乘智印經卷第五
+  type: juan
+  level: 1
+hash: sha256:4fa719c9af6d2d5c6bae10e985264783115ef9f00c63bef579355b0d36565d93
